@@ -1,6 +1,6 @@
-A collection of security utilities for Linux
+# A collection of security utilities for Linux
 
-Simple-Shell
+## Simple-Shell
 A simple shell intended to use in conjugtion with OpenSSH ForceCommand or Chroot
 
 the set working directory, umask
